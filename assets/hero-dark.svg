@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Padula, Diego A. — Engenheiro de Produção Mecânica e MBA em Engenharia de Software">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <radialGradient id="glowDark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF4F00" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#FF4F00" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FF4F00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="coreDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF4F00"/>
+      <stop offset="100%" stop-color="#FF8A00"/>
+    </linearGradient>
+    <pattern id="gridDark" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.45"/>
+    </pattern>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      .orbit-cw { transform-origin: 985px 160px; animation: spinSlow 28s linear infinite; }
+      .orbit-ccw { transform-origin: 985px 160px; animation: spinReverse 42s linear infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spinSlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinReverse {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .anim { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#bgDark)" stroke="#263042" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="318" rx="18" fill="url(#gridDark)"/>
+  <circle cx="985" cy="160" r="190" fill="url(#glowDark)"/>
+
+  <!-- Status pill -->
+  <rect x="56" y="42" width="430" height="28" rx="14" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <circle class="pulse anim" cx="76" cy="56" r="4.5" fill="#22C55E"/>
+  <text class="mono" x="90" y="60" font-size="11.5" font-weight="600" fill="#C9D1D9" letter-spacing="0.6">DULA.ONE OPEN LAB  •  ABERTO A PROJETOS &amp; PARCERIAS</text>
+
+  <!-- Main Heading -->
+  <text class="sans" x="56" y="124" font-size="48" font-weight="800" fill="#F0F6FC" letter-spacing="-0.8">Padula, Diego A<tspan fill="#FF4F00">.</tspan></text>
+  <text class="sans" x="56" y="162" font-size="18" font-weight="600" fill="#C9D1D9">Engenheiro de Produção Mecânica  •  MBA em Engenharia de Software</text>
+
+  <!-- Description -->
+  <text class="sans" x="56" y="198" font-size="15" fill="#8B949E">Conectando operações industriais, software sob medida, automação/IA e design 3D</text>
+  <text class="sans" x="56" y="222" font-size="15" fill="#8B949E">para transformar complexidade em produtos limpos e escaláveis.</text>
+
+  <!-- Micro-tags -->
+  <g transform="translate(56, 254)">
+    <rect x="0" y="0" width="156" height="28" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text class="mono" x="78" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#C9D1D9">CLEAN ARCHITECTURE</text>
+
+    <rect x="168" y="0" width="136" height="28" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text class="mono" x="236" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#C9D1D9">AUTOMAÇÃO &amp; IA</text>
+
+    <rect x="316" y="0" width="116" height="28" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text class="mono" x="374" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#C9D1D9">SAP S/4HANA</text>
+
+    <rect x="444" y="0" width="110" height="28" rx="7" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text class="mono" x="499" y="18" text-anchor="middle" font-size="11" font-weight="600" fill="#C9D1D9">DESIGN &amp; 3D</text>
+  </g>
+
+  <!-- Orbital Blueprint Graphic -->
+  <g>
+    <line x1="850" y1="160" x2="1120" y2="160" stroke="#30363D" stroke-width="1" stroke-dasharray="4 4"/>
+    <line x1="985" y1="26" x2="985" y2="294" stroke="#30363D" stroke-width="1" stroke-dasharray="4 4"/>
+    <circle cx="985" cy="160" r="118" fill="none" stroke="#263042" stroke-width="1.2"/>
+    <circle cx="985" cy="160" r="84" fill="none" stroke="#30363D" stroke-width="1.2" stroke-dasharray="6 6"/>
+    <circle cx="985" cy="160" r="48" fill="none" stroke="#FF4F00" stroke-opacity="0.45" stroke-width="1.5"/>
+
+    <g class="orbit-cw anim">
+      <circle cx="985" cy="42" r="6" fill="#FF4F00"/>
+      <circle cx="985" cy="42" r="11" fill="none" stroke="#FF4F00" stroke-opacity="0.4" stroke-width="1.5"/>
+    </g>
+
+    <g class="orbit-ccw anim">
+      <circle cx="901" cy="160" r="5" fill="#C9D1D9"/>
+      <circle cx="1069" cy="160" r="4" fill="#38BDF8"/>
+    </g>
+
+    <circle cx="985" cy="160" r="18" fill="url(#coreDark)"/>
+    <circle cx="985" cy="160" r="6" fill="#0D1117"/>
+  </g>
+</svg>

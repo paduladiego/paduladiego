@@ -1,16 +1,30 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Padula, Diego A. — Engenheiro de Produção Mecânica e MBA em Engenharia de Software" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</p>
 
-# Olá, eu sou o Diego Padula 👋
+<p align="center">
+  <a href="https://dula.one"><img src="https://img.shields.io/badge/Site-Dula.One-FF4F00?style=flat-square&logo=googlechrome&logoColor=white" alt="Dula.One" /></a>
+  <a href="https://www.linkedin.com/in/paduladiego"><img src="https://img.shields.io/badge/LinkedIn-paduladiego-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.behance.net/paduladiego"><img src="https://img.shields.io/badge/Behance-Portfólio-1769FF?style=flat-square&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="https://desire.earth"><img src="https://img.shields.io/badge/DESIRE_Studios®-desire.earth-181717?style=flat-square" alt="DESIRE Studios" /></a>
+  <a href="https://github.com/paduladiego?tab=repositories"><img src="https://img.shields.io/badge/Open_Lab-Repositórios-24292F?style=flat-square&logo=github&logoColor=white" alt="Open Lab" /></a>
+</p>
 
-**Engenheiro de Produção Mecânica • MBA em Engenharia de Software**  
-*Conectando engenharia industrial, software sob medida, automação/IA e design 3D para transformar operações complexas em soluções simples e escaláveis.*
+---
 
-[![Dula.One](https://img.shields.io/badge/Site-Dula.One-FF4F00?style=flat-square&logo=googlechrome&logoColor=white)](https://dula.one)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-paduladiego-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paduladiego)
-[![Behance](https://img.shields.io/badge/Behance-Portfólio-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/paduladiego)
-[![DESIRE Studios](https://img.shields.io/badge/DESIRE_Studios®-desire.earth-181717?style=flat-square)](https://desire.earth)
+## 🚀 Projetos em Destaque
 
-</div>
+<p align="center">
+  <a href="https://dula.one"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-dula-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-dula-light.svg" /><img alt="Dula.One" src="./assets/card-dula-dark.svg" width="49%" /></picture></a>
+  <a href="https://iinoc.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-iinoc-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-iinoc-light.svg" /><img alt="iinoc.com" src="./assets/card-iinoc-dark.svg" width="49%" /></picture></a>
+  <br />
+  <a href="https://see.newdreams.studio/app/kizuna2026"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kizuna-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-kizuna-light.svg" /><img alt="Kizuna 2026 — Festival do Japão" src="./assets/card-kizuna-dark.svg" width="49%" /></picture></a>
+  <a href="https://github.com/paduladiego/fracta"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-fracta-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-fracta-light.svg" /><img alt="Fracta" src="./assets/card-fracta-dark.svg" width="49%" /></picture></a>
+</p>
 
 ---
 
@@ -27,19 +41,7 @@ Atuo na interseção entre **operações industriais, engenharia de software e d
 
 ---
 
-## 🚀 Projetos em Destaque
-
-### 💻 Software, Experiências Web & Open Lab
-
-| Projeto | Descrição |
-| :--- | :--- |
-| [**Dula.One**](https://dula.one) | Hub principal de engenharia, software sob medida, automação, UX/UI e laboratório contínuo de P&D (*Open Lab*). |
-| [**iinoc.com (`iinoc'ia`)**](https://iinoc.com) | Portal interativo e modular do universo autoral **iinoc'ia** (Astro, TypeScript, Tailwind CSS, GSAP e micro-backend PHP/MySQL), com e-reader dedicado, áudio sincronizado, skins isoladas por obra e suporte a 5 idiomas. |
-| [**Kizuna 2026 — Festival do Japão**](https://see.newdreams.studio/app/kizuna2026) | Aplicação web interativa desenvolvida com a **NewDreams Studio** para o **Espaço Kizuna** do Festival do Japão, conectando tecnologia, memória e experiência cultural do evento. |
-| [**Fracta**](https://github.com/paduladiego/fracta) | Aplicação desktop em Python para processamento em massa de imagens e corte de vídeos 100% offline, usando FFmpeg e arquitetura limpa. |
-| [**Open Lab no GitHub**](https://github.com/paduladiego?tab=repositories) | Repositórios públicos com utilitários web, automações administrativas, provas de conceito em IA e ferramentas de produtividade. |
-
-### 🎨 Criativo & Editorial
+## 🎨 Frente Criativa & Editorial
 
 - [**DESIRE Studios®**](https://desire.earth) — Estúdio criativo voltado à produção autoral de literatura, design, jogos e universos narrativos com mitologia própria.
 - [**Revista Universo GalAxis**](https://www.amazon.com.br/dp/B08RD1Z497) — Publicação de ficção científica e fantasia unindo storytelling, design editorial e direção de arte.
@@ -47,7 +49,10 @@ Atuo na interseção entre **operações industriais, engenharia de software e d
 
 ---
 
-## 🛠️ Stack & Ferramentas
+<details>
+<summary><strong>🛠️ Stack & Ferramentas</strong> — Python • TypeScript • Astro • React • PHP • SAP S/4HANA • Blender <em>(clique para expandir)</em></summary>
+
+<br />
 
 **Desenvolvimento & Automação**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -75,10 +80,10 @@ Atuo na interseção entre **operações industriais, engenharia de software e d
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
 
+</details>
+
 ---
 
-<div align="center">
-
-Aberto a conexões, projetos de engenharia/software e trocas sobre tecnologia, produto, cinema e literatura fantástica.
-
-</div>
+<p align="center">
+  Aberto a conexões, projetos de engenharia/software e trocas sobre tecnologia, produto, cinema e literatura fantástica.
+</p>

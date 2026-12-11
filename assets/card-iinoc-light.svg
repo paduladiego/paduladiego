@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="iinoc.com — Portal Interativo">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="558" height="218" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+  <rect x="28" y="1" width="120" height="3" rx="1.5" fill="#9333EA"/>
+
+  <g transform="translate(476, 30)">
+    <circle cx="18" cy="20" r="16" fill="none" stroke="#9333EA" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <circle cx="18" cy="20" r="9" fill="none" stroke="#A855F7" stroke-width="1.5"/>
+    <circle cx="18" cy="20" r="3.5" fill="#9333EA"/>
+  </g>
+  <text class="sans" x="526" y="42" text-anchor="end" font-size="18" font-weight="700" fill="#64748B">↗</text>
+
+  <text class="mono" x="28" y="44" font-size="11" font-weight="700" fill="#7E22CE" letter-spacing="0.8">PORTAL INTERATIVO  •  5 IDIOMAS</text>
+  <text class="sans" x="28" y="84" font-size="26" font-weight="800" fill="#0F172A">iinoc.com</text>
+  <text class="sans" x="28" y="118" font-size="14" fill="#475569">Universo autoral modular com e-reader, áudio sincronizado,</text>
+  <text class="sans" x="28" y="139" font-size="14" fill="#475569">skins isoladas por obra e arquitetura Astro + PHP/MySQL.</text>
+
+  <g transform="translate(28, 168)">
+    <rect x="0" y="0" width="60" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text class="mono" x="30" y="17" text-anchor="middle" font-size="11" fill="#334155">Astro</text>
+
+    <rect x="68" y="0" width="92" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text class="mono" x="114" y="17" text-anchor="middle" font-size="11" fill="#334155">TypeScript</text>
+
+    <rect x="168" y="0" width="54" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text class="mono" x="195" y="17" text-anchor="middle" font-size="11" fill="#334155">GSAP</text>
+
+    <rect x="230" y="0" width="88" height="26" rx="6" fill="#F6F8FA" stroke="#D0D7DE"/>
+    <text class="mono" x="274" y="17" text-anchor="middle" font-size="11" fill="#334155">PHP/MySQL</text>
+  </g>
+</svg>
