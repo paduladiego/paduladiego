@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" role="img" aria-label="Dula.One — Hub &amp; Open Lab">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="558" height="218" rx="16" fill="#0D1117" stroke="#263042" stroke-width="1.5"/>
+  <rect x="28" y="1" width="120" height="3" rx="1.5" fill="#FF4F00"/>
+
+  <!-- Emblem top right -->
+  <g transform="translate(476, 30)">
+    <polygon points="18,2 34,11 34,29 18,38 2,29 2,11" fill="none" stroke="#FF4F00" stroke-width="1.8" stroke-opacity="0.85"/>
+    <circle cx="18" cy="20" r="4.5" fill="#FF4F00"/>
+  </g>
+  <text class="sans" x="526" y="42" text-anchor="end" font-size="18" font-weight="700" fill="#8B949E">↗</text>
+
+  <text class="mono" x="28" y="44" font-size="11" font-weight="700" fill="#FF7A33" letter-spacing="0.8">HUB &amp; OPEN LAB</text>
+  <text class="sans" x="28" y="84" font-size="26" font-weight="800" fill="#F0F6FC">Dula.One</text>
+  <text class="sans" x="28" y="118" font-size="14" fill="#9CA3AF">Engenharia, software sob medida, automação RPA/IA,</text>
+  <text class="sans" x="28" y="139" font-size="14" fill="#9CA3AF">UX/UI e laboratório contínuo de P&amp;D.</text>
+
+  <g transform="translate(28, 168)">
+    <rect x="0" y="0" width="66" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text class="mono" x="33" y="17" text-anchor="middle" font-size="11" fill="#C9D1D9">Python</text>
+
+    <rect x="74" y="0" width="50" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text class="mono" x="99" y="17" text-anchor="middle" font-size="11" fill="#C9D1D9">Web</text>
+
+    <rect x="132" y="0" width="84" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text class="mono" x="174" y="17" text-anchor="middle" font-size="11" fill="#C9D1D9">RPA &amp; IA</text>
+
+    <rect x="224" y="0" width="50" height="26" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text class="mono" x="249" y="17" text-anchor="middle" font-size="11" fill="#C9D1D9">PMO</text>
+  </g>
+</svg>
