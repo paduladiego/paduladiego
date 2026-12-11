@@ -1,80 +1,84 @@
-# 👋 Olá, eu sou o Padula
+<div align="center">
 
-Sou **Engenheiro de Produção Mecânica** com **MBA em Engenharia de Software**, atuando na interseção entre **engenharia, design e tecnologia**. Minha missão é transformar ideias em soluções **inovadoras, eficientes e criativas**.
+# Olá, eu sou o Diego Padula 👋
 
-Atualmente:
-- 🎨 Cofundador da **DESIRE Studios®**, liderando projetos de design, UX/UI, modelagem 3D, branding e narrativas criativas.  
-- 💻 Desenvolvedor com foco em **Python, JavaScript, HTML, CSS**, criação de sites e automações.  
-- ✍️ Criador de conteúdos autorais em literatura, jogos e universos narrativos.  
+**Engenheiro de Produção Mecânica • MBA em Engenharia de Software**  
+*Conectando engenharia industrial, software sob medida, automação/IA e design 3D para transformar operações complexas em soluções simples e escaláveis.*
 
----
+[![Dula.One](https://img.shields.io/badge/Site-Dula.One-FF4F00?style=flat-square&logo=googlechrome&logoColor=white)](https://dula.one)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-paduladiego-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paduladiego)
+[![Behance](https://img.shields.io/badge/Behance-Portfólio-1769FF?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/paduladiego)
+[![DESIRE Studios](https://img.shields.io/badge/DESIRE_Studios®-desire.earth-181717?style=flat-square)](https://desire.earth)
 
-## 🚀 Tecnologias e Ferramentas
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?logo=blender&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?logo=autodesk&logoColor=white)
-![SAP](https://img.shields.io/badge/SAP-0FAAFF?logo=sap&logoColor=white)
-
----
-
-## 📌 Projetos em Destaque
-
-- [**DESIRE Studios®**](https://desire.earth)  
-  Produção de conteúdos autorais em literatura, design, jogos e narrativas com mitologia própria.
-
-- [**Revista Universo GalAxis**](https://www.amazon.com.br/Universo-GalAxis-Anual-DESIRE-STUDIOS-ebook/dp/B08RD1Z497/ref=sr_1_1?__mk_pt_BR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=295RQCX7C6ZKR&dib=eyJ2IjoiMSJ9.t-ojXPfdb2QkdQdYS0s2zQ._x4mel6vVKkzjIzms_5eM0AszLdLgOZAKtO_NDWgwug&dib_tag=se&keywords=Universo+GalAxis+Anual+2019&qid=1756260763&sprefix=universo+galaxis+anual+2019%2Caps%2C518&sr=8-1)  
-  Publicação de ficção científica e fantasia, integrando **storytelling, design e edição**.
-
-- [**Gestão de Projeto Editorial – Shiroma, Phoenix Terra**](https://www.amazon.com.br/Shiroma-Phoenix-Terra-Matadora-Ciborgue-ebook/dp/B08RCD1SCN/)  
-  Gestão e coordenação da publicação de livro autoral em parceria criativa, com foco em **planejamento, edição e narrativa de impacto**.
-
-- [**Padula.One**](https://padula.one)  
-  Plataforma pessoal de portifólio e aprendizado que une engenharia, design e software, explorando automações, testes, sites e identidades visuais.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div>
-  <a href="https://github.com/paduladiego">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=paduladiego&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paduladiego&layout=compact&langs_count=16&theme=dracula"/>
-  </a>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Padula-Python" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Padula-Js" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  <img align="center" alt="Padula-HTML" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Padula-CSS" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Padula-Java" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-  <img align="center" alt="Padula-React" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Padula-Figma" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg">
-  <img align="center" alt="Padula-Blender" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg">
-  <img align="center" alt="Padula-AutoCAD" height="40" width="50" src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/autodesk.svg?color=white">
-  <img align="center" alt="Padula-Wordpress" height="40" width="50" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg">
-  <img align="center" alt="Padula-SAP" height="40" width="50" src="https://img.icons8.com/color/48/sap.png">
 </div>
 
 ---
 
-## 🌎 Sobre mim
+## 🧭 O que eu construo
 
-- 💡 Filosofia: *"Quem divide, multiplica."*  
-- 📚 Interesses: cultura, literatura fantástica, cinema, quadrinhos e projetos sociais.  
-- 🧭 Busco sempre unir **estética + eficiência + inovação** para criar impacto real.  
+Atuo na interseção entre **operações industriais, engenharia de software e direção criativa**, eliminando gargalos operacionais e criando produtos digitais com foco em arquitetura limpa e usabilidade:
+
+| Pilar | Foco de Atuação |
+| :--- | :--- |
+| **Software & Automação** | Aplicações web e desktop, APIs REST, automação de rotinas (RPA/scraping) e utilitários open-source com Clean Architecture. |
+| **IA Generativa & Dados** | Fluxos com IA generativa, agentes conversacionais, saneamento de bases de dados e painéis analíticos. |
+| **Engenharia, PMO & ERP** | Governança técnica e orçamentária (CAPEX), melhoria de processos (Lean/BPMN) e ecossistema SAP S/4HANA. |
+| **Design, 3D & Narrativa** | UX/UI, Design Systems, modelagem/animação 3D (Blender / Digital Twins) e projetos autorais na **DESIRE Studios®**. |
 
 ---
 
-## 🔗 Conecte-se comigo
+## 🚀 Projetos em Destaque
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paduladiego)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?logo=behance&logoColor=white)](https://www.behance.net/paduladiego)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/paduladiego)
-[![Portfólio](https://img.shields.io/badge/Portfólio-Padula.One-FF4F00)](https://padula.one)
+### 💻 Software, Experiências Web & Open Lab
+
+| Projeto | Descrição |
+| :--- | :--- |
+| [**Dula.One**](https://dula.one) | Hub principal de engenharia, software sob medida, automação, UX/UI e laboratório contínuo de P&D (*Open Lab*). |
+| [**iinoc.com (`iinoc'ia`)**](https://iinoc.com) | Portal interativo e modular do universo autoral **iinoc'ia** (Astro, TypeScript, Tailwind CSS, GSAP e micro-backend PHP/MySQL), com e-reader dedicado, áudio sincronizado, skins isoladas por obra e suporte a 5 idiomas. |
+| [**Kizuna 2026 — Festival do Japão**](https://see.newdreams.studio/app/kizuna2026) | Aplicação web interativa desenvolvida com a **NewDreams Studio** para o **Espaço Kizuna** do Festival do Japão, conectando tecnologia, memória e experiência cultural do evento. |
+| [**Fracta**](https://github.com/paduladiego/fracta) | Aplicação desktop em Python para processamento em massa de imagens e corte de vídeos 100% offline, usando FFmpeg e arquitetura limpa. |
+| [**Open Lab no GitHub**](https://github.com/paduladiego?tab=repositories) | Repositórios públicos com utilitários web, automações administrativas, provas de conceito em IA e ferramentas de produtividade. |
+
+### 🎨 Criativo & Editorial
+
+- [**DESIRE Studios®**](https://desire.earth) — Estúdio criativo voltado à produção autoral de literatura, design, jogos e universos narrativos com mitologia própria.
+- [**Revista Universo GalAxis**](https://www.amazon.com.br/dp/B08RD1Z497) — Publicação de ficção científica e fantasia unindo storytelling, design editorial e direção de arte.
+- [**Shiroma, Phoenix Terra**](https://www.amazon.com.br/dp/B08RCD1SCN) — Gestão e coordenação editorial de obra autoral em parceria criativa.
+
+---
+
+## 🛠️ Stack & Ferramentas
+
+**Desenvolvimento & Automação**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**ERP, Dados & Engenharia**  
+![SAP S/4HANA](https://img.shields.io/badge/SAP_S/4HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logoColor=black)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white)
+![GenAI & RPA](https://img.shields.io/badge/GenAI_%26_RPA-6E40C9?style=flat-square)
+
+**Design, UX/UI & 3D**  
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
+
+---
+
+<div align="center">
+
+Aberto a conexões, projetos de engenharia/software e trocas sobre tecnologia, produto, cinema e literatura fantástica.
+
+</div>
